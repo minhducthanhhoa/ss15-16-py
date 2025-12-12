@@ -1,0 +1,9 @@
+Module này thuộc nghiệp vụ nào?
+
+Module Sale Management (sale) thuộc nghiệp vụ Quản lý bán hàng trong hệ thống ERP Odoo.
+Nhiệm vụ chính:
+Tạo và quản lý báo giá (Quotation)
+Chuyển báo giá thành đơn bán hàng (Sales Order)
+Theo dõi trạng thái đơn hàng
+Kết nối với module kho (stock) để giao hàng
+Liên kết với kế toán (account) để tạo hóa đơn

@@ -1,0 +1,26 @@
+1.View Form: sale_order_form
+
+File: sale/views/sale_order_views.xml
+Là màn hình chính để xử lý đơn hàng.
+Hiển thị:
+Tên đơn
+Khách hàng
+Ngày đơn hàng
+Danh sách dòng sản phẩm
+Nút: "Send by Email", "Confirm Sale", "Cancel"
+Dòng quan trọng:
+<record id="view_order_form" model="ir.ui.view">
+Đây là khai báo view Form cho model sale.order.
+
+2.View Tree: sale_order_tree
+
+File: sale/views/sale_order_views.xml
+Hiển thị danh sách đơn hàng dạng bảng.
+Cột thường có:
+Số đơn
+Khách hàng
+Ngày
+Trạng thái
+Tổng tiền
+Dòng quan trọng:
+<record id="view_order_tree" model="ir.ui.view">

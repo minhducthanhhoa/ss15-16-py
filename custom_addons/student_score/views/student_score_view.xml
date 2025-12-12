@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+
+        <record id="student_score_form_inherit" model="ir.ui.view">
+            <field name="name">student.management.form.score</field>
+            <field name="model">student.management</field>
+            <field name="inherit_id" ref="student_management.student_management_form"/>
+            <field name="arch" type="xml">
+
+                <group position="after">
+                    <group string="Student Scores">
+                        <field name="score_math"/>
+                        <field name="score_english"/>
+                        <field name="score_average" readonly="1"/>
+                    </group>
+
+                    <footer>
+                        <button name="action_calculate_average"
+                                type="object"
+                                string="Calculate Average"
+                                class="btn-primary"/>
+                    </footer>
+
+                </group>
+
+            </field>
+        </record>
+
+    </data>
+</odoo>
